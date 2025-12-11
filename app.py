@@ -23,7 +23,7 @@ html, body { background-color: #0b0f19; color: white; }
 </style>
 """, unsafe_allow_html=True)
 
-st.markdown("<div class='title'>UFC Fight Predictor</div>", unsafe_allow_html=True)
+st.markdown("<div class='title'>FIGHT OUTCOME PREDICTION</div>", unsafe_allow_html=True)
 st.markdown("<div class='subtitle'>ML-powered winner prediction</div>", unsafe_allow_html=True)
 st.divider()
 
